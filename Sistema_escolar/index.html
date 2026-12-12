@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de alumnos</title>
+    <script src="./js/functions.js"></script>
+</head>
+<body>
+    <input type="button" value="generar alumnos" onclick="generar()">
+
+    <select id="formato" onchange="mostrar()">
+        <option value="sql">SQL</option>
+        <option value="csv">CSV</option>
+        <option value="json">JSON</option>
+        <option value="xml">XML</option>
+    </select>
+
+    <input type="button" value="guardar alumnos" onclick="guardar()">
+
+    <pre id="salida"></pre>
+</body>
+</html>
